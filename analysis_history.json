@@ -1,0 +1,591 @@
+[
+  {
+    "sentiment": "positive",
+    "polarity": 0.5,
+    "subjectivity": 0.6,
+    "confidence": 50.0,
+    "emotions": [
+      "joy"
+    ],
+    "word_count": 4,
+    "analysis_details": {
+      "sentence_count": 1,
+      "average_sentence_sentiment": 0.5,
+      "positive_sentences": 1,
+      "negative_sentences": 0,
+      "neutral_sentences": 0
+    },
+    "timestamp": "2025-11-08T01:38:52.678796",
+    "text_preview": "i love this project"
+  },
+  {
+    "sentiment": "neutral",
+    "polarity": 0.0,
+    "subjectivity": 0.0,
+    "confidence": 0.0,
+    "emotions": [
+      "neutral"
+    ],
+    "word_count": 4,
+    "analysis_details": {
+      "sentence_count": 1,
+      "average_sentence_sentiment": 0.0,
+      "positive_sentences": 0,
+      "negative_sentences": 0,
+      "neutral_sentences": 1
+    },
+    "timestamp": "2025-11-08T01:39:14.763690",
+    "text_preview": "i clashed with him"
+  },
+  {
+    "sentiment": "neutral",
+    "polarity": 0.0,
+    "subjectivity": 0.0,
+    "confidence": 0.0,
+    "emotions": [
+      "neutral"
+    ],
+    "word_count": 3,
+    "analysis_details": {
+      "sentence_count": 1,
+      "average_sentence_sentiment": 0.0,
+      "positive_sentences": 0,
+      "negative_sentences": 0,
+      "neutral_sentences": 1
+    },
+    "timestamp": "2025-11-08T01:39:26.934496",
+    "text_preview": "please help me"
+  },
+  {
+    "sentiment": "negative",
+    "polarity": -0.5,
+    "subjectivity": 1.0,
+    "confidence": 50.0,
+    "emotions": [
+      "neutral"
+    ],
+    "word_count": 4,
+    "analysis_details": {
+      "sentence_count": 1,
+      "average_sentence_sentiment": -0.5,
+      "positive_sentences": 0,
+      "negative_sentences": 1,
+      "neutral_sentences": 0
+    },
+    "timestamp": "2025-11-08T01:47:24.695438",
+    "text_preview": "i am feeling ill"
+  },
+  {
+    "sentiment": "neutral",
+    "polarity": 0.0,
+    "subjectivity": 0.0,
+    "confidence": 0.0,
+    "emotions": [
+      "neutral"
+    ],
+    "word_count": 3,
+    "analysis_details": {
+      "sentence_count": 1,
+      "average_sentence_sentiment": 0.0,
+      "positive_sentences": 0,
+      "negative_sentences": 0,
+      "neutral_sentences": 1
+    },
+    "timestamp": "2025-11-08T02:03:25.700180",
+    "text_preview": "sahil kicked rahul"
+  },
+  {
+    "sentiment": "neutral",
+    "polarity": 0.0,
+    "subjectivity": 0.0,
+    "confidence": 0.0,
+    "emotions": [
+      "neutral"
+    ],
+    "word_count": 3,
+    "analysis_details": {
+      "sentence_count": 1,
+      "average_sentence_sentiment": 0.0,
+      "positive_sentences": 0,
+      "negative_sentences": 0,
+      "neutral_sentences": 1
+    },
+    "timestamp": "2025-11-08T02:03:41.176977",
+    "text_preview": "sahil tamed rahul"
+  },
+  {
+    "sentiment": "positive",
+    "polarity": 0.455,
+    "subjectivity": 0.845,
+    "confidence": 45.5,
+    "emotions": [
+      "neutral"
+    ],
+    "word_count": 5,
+    "analysis_details": {
+      "sentence_count": 1,
+      "average_sentence_sentiment": 0.455,
+      "positive_sentences": 1,
+      "negative_sentences": 0,
+      "neutral_sentences": 0
+    },
+    "timestamp": "2025-11-08T02:03:59.574361",
+    "text_preview": "gulab jamun is very sweet"
+  },
+  {
+    "sentiment": "negative",
+    "polarity": -0.4,
+    "subjectivity": 0.7,
+    "confidence": 40.0,
+    "emotions": [
+      "neutral"
+    ],
+    "word_count": 10,
+    "analysis_details": {
+      "sentence_count": 1,
+      "average_sentence_sentiment": -0.4,
+      "positive_sentences": 0,
+      "negative_sentences": 1,
+      "neutral_sentences": 0
+    },
+    "timestamp": "2025-11-08T14:01:24.361894",
+    "text_preview": "i pushed my limits in gym now im feeling tired"
+  },
+  {
+    "sentiment": "negative",
+    "polarity": -0.5,
+    "subjectivity": 1.0,
+    "confidence": 50.0,
+    "emotions": [
+      "sadness"
+    ],
+    "word_count": 9,
+    "analysis_details": {
+      "sentence_count": 1,
+      "average_sentence_sentiment": -0.5,
+      "positive_sentences": 0,
+      "negative_sentences": 1,
+      "neutral_sentences": 0
+    },
+    "timestamp": "2025-11-08T18:23:30.668353",
+    "text_preview": "my father bought me icecream still i was sad"
+  },
+  {
+    "sentiment": "negative",
+    "polarity": -0.5,
+    "subjectivity": 1.0,
+    "confidence": 50.0,
+    "emotions": [
+      "sadness"
+    ],
+    "word_count": 9,
+    "analysis_details": {
+      "sentence_count": 1,
+      "average_sentence_sentiment": -0.5,
+      "positive_sentences": 0,
+      "negative_sentences": 1,
+      "neutral_sentences": 0
+    },
+    "timestamp": "2025-11-08T18:23:31.344139",
+    "text_preview": "my father bought me icecream still i was sad"
+  },
+  {
+    "sentiment": "neutral",
+    "polarity": 0.0,
+    "subjectivity": 0.0,
+    "confidence": 0.0,
+    "emotions": [
+      "neutral"
+    ],
+    "word_count": 9,
+    "analysis_details": {
+      "sentence_count": 1,
+      "average_sentence_sentiment": 0.0,
+      "positive_sentences": 0,
+      "negative_sentences": 0,
+      "neutral_sentences": 1
+    },
+    "timestamp": "2025-11-08T18:38:16.495833",
+    "text_preview": "i ate an apple and it hurt my jaws"
+  },
+  {
+    "sentiment": "neutral",
+    "polarity": 0.0,
+    "subjectivity": 0.0,
+    "confidence": 0.0,
+    "emotions": [
+      "neutral"
+    ],
+    "word_count": 6,
+    "analysis_details": {
+      "sentence_count": 1,
+      "average_sentence_sentiment": 0.0,
+      "positive_sentences": 0,
+      "negative_sentences": 0,
+      "neutral_sentences": 1
+    },
+    "timestamp": "2025-11-08T18:38:44.840174",
+    "text_preview": "honey bee pinched me felt burn"
+  },
+  {
+    "sentiment": "positive",
+    "polarity": 0.5,
+    "subjectivity": 0.6,
+    "confidence": 50.0,
+    "emotions": [
+      "joy"
+    ],
+    "word_count": 3,
+    "analysis_details": {
+      "sentence_count": 1,
+      "average_sentence_sentiment": 0.5,
+      "positive_sentences": 1,
+      "negative_sentences": 0,
+      "neutral_sentences": 0
+    },
+    "timestamp": "2025-11-08T18:38:58.850579",
+    "text_preview": "i love icecream"
+  },
+  {
+    "sentiment": "positive",
+    "polarity": 0.5,
+    "subjectivity": 0.6,
+    "confidence": 50.0,
+    "emotions": [
+      "joy"
+    ],
+    "word_count": 3,
+    "analysis_details": {
+      "sentence_count": 1,
+      "average_sentence_sentiment": 0.5,
+      "positive_sentences": 1,
+      "negative_sentences": 0,
+      "neutral_sentences": 0
+    },
+    "timestamp": "2025-11-08T18:38:58.962051",
+    "text_preview": "i love icecream"
+  },
+  {
+    "sentiment": "neutral",
+    "polarity": 0.0,
+    "subjectivity": 0.0,
+    "confidence": 0.0,
+    "emotions": [
+      "neutral"
+    ],
+    "word_count": 8,
+    "analysis_details": {
+      "sentence_count": 1,
+      "average_sentence_sentiment": 0.0,
+      "positive_sentences": 0,
+      "negative_sentences": 0,
+      "neutral_sentences": 1
+    },
+    "timestamp": "2025-11-08T18:39:22.690157",
+    "text_preview": "i won football match we were in tears"
+  },
+  {
+    "sentiment": "neutral",
+    "polarity": 0.0,
+    "subjectivity": 0.0,
+    "confidence": 0.0,
+    "emotions": [
+      "neutral"
+    ],
+    "word_count": 8,
+    "analysis_details": {
+      "sentence_count": 1,
+      "average_sentence_sentiment": 0.0,
+      "positive_sentences": 0,
+      "negative_sentences": 0,
+      "neutral_sentences": 1
+    },
+    "timestamp": "2025-11-08T18:39:22.785154",
+    "text_preview": "i won football match we were in tears"
+  },
+  {
+    "sentiment": "positive",
+    "polarity": 0.8,
+    "subjectivity": 1.0,
+    "confidence": 80.0,
+    "emotions": [
+      "joy"
+    ],
+    "word_count": 10,
+    "analysis_details": {
+      "sentence_count": 1,
+      "average_sentence_sentiment": 0.8,
+      "positive_sentences": 1,
+      "negative_sentences": 0,
+      "neutral_sentences": 0
+    },
+    "timestamp": "2025-11-08T18:39:28.524678",
+    "text_preview": "i won football match we were in tears but happy"
+  },
+  {
+    "sentiment": "negative",
+    "polarity": -0.5,
+    "subjectivity": 1.0,
+    "confidence": 50.0,
+    "emotions": [
+      "sadness"
+    ],
+    "word_count": 3,
+    "analysis_details": {
+      "sentence_count": 1,
+      "average_sentence_sentiment": -0.5,
+      "positive_sentences": 0,
+      "negative_sentences": 1,
+      "neutral_sentences": 0
+    },
+    "timestamp": "2025-11-08T18:39:46.484702",
+    "text_preview": "sahil is sad"
+  },
+  {
+    "sentiment": "neutral",
+    "polarity": 0.0,
+    "subjectivity": 0.0,
+    "confidence": 0.0,
+    "emotions": [
+      "anger"
+    ],
+    "word_count": 3,
+    "analysis_details": {
+      "sentence_count": 1,
+      "average_sentence_sentiment": 0.0,
+      "positive_sentences": 0,
+      "negative_sentences": 0,
+      "neutral_sentences": 1
+    },
+    "timestamp": "2025-11-08T18:39:56.558885",
+    "text_preview": "sahil is furious"
+  },
+  {
+    "sentiment": "neutral",
+    "polarity": 0.0,
+    "subjectivity": 0.0,
+    "confidence": 0.0,
+    "emotions": [
+      "anger"
+    ],
+    "word_count": 3,
+    "analysis_details": {
+      "sentence_count": 1,
+      "average_sentence_sentiment": 0.0,
+      "positive_sentences": 0,
+      "negative_sentences": 0,
+      "neutral_sentences": 1
+    },
+    "timestamp": "2025-11-08T18:39:57.341442",
+    "text_preview": "sahil is furious"
+  },
+  {
+    "sentiment": "negative",
+    "polarity": -0.5,
+    "subjectivity": 1.0,
+    "confidence": 50.0,
+    "emotions": [
+      "neutral"
+    ],
+    "word_count": 3,
+    "analysis_details": {
+      "sentence_count": 1,
+      "average_sentence_sentiment": -0.5,
+      "positive_sentences": 0,
+      "negative_sentences": 1,
+      "neutral_sentences": 0
+    },
+    "timestamp": "2025-11-08T18:40:15.613549",
+    "text_preview": "sahil is ill"
+  },
+  {
+    "sentiment": "positive",
+    "polarity": 0.6,
+    "subjectivity": 0.95,
+    "confidence": 60.0,
+    "emotions": [
+      "neutral"
+    ],
+    "word_count": 6,
+    "analysis_details": {
+      "sentence_count": 1,
+      "average_sentence_sentiment": 0.6,
+      "positive_sentences": 1,
+      "negative_sentences": 0,
+      "neutral_sentences": 0
+    },
+    "timestamp": "2025-11-08T18:50:29.389729",
+    "text_preview": "my mom is loving and caring"
+  },
+  {
+    "sentiment": "positive",
+    "polarity": 0.6,
+    "subjectivity": 0.95,
+    "confidence": 60.0,
+    "emotions": [
+      "neutral"
+    ],
+    "word_count": 6,
+    "analysis_details": {
+      "sentence_count": 1,
+      "average_sentence_sentiment": 0.6,
+      "positive_sentences": 1,
+      "negative_sentences": 0,
+      "neutral_sentences": 0
+    },
+    "timestamp": "2025-11-08T18:50:29.740936",
+    "text_preview": "my mom is loving and caring"
+  },
+  {
+    "sentiment": "positive",
+    "polarity": 0.6,
+    "subjectivity": 0.95,
+    "confidence": 60.0,
+    "emotions": [
+      "neutral"
+    ],
+    "word_count": 6,
+    "analysis_details": {
+      "sentence_count": 1,
+      "average_sentence_sentiment": 0.6,
+      "positive_sentences": 1,
+      "negative_sentences": 0,
+      "neutral_sentences": 0
+    },
+    "timestamp": "2025-11-08T18:50:30.139999",
+    "text_preview": "my mom is loving and caring"
+  },
+  {
+    "sentiment": "positive",
+    "polarity": 0.6,
+    "subjectivity": 0.95,
+    "confidence": 60.0,
+    "emotions": [
+      "neutral"
+    ],
+    "word_count": 6,
+    "analysis_details": {
+      "sentence_count": 1,
+      "average_sentence_sentiment": 0.6,
+      "positive_sentences": 1,
+      "negative_sentences": 0,
+      "neutral_sentences": 0
+    },
+    "timestamp": "2025-11-08T18:50:49.787044",
+    "text_preview": "all moms are loving and caring"
+  },
+  {
+    "sentiment": "negative",
+    "polarity": -0.7,
+    "subjectivity": 0.667,
+    "confidence": 70.0,
+    "emotions": [
+      "neutral"
+    ],
+    "word_count": 4,
+    "analysis_details": {
+      "sentence_count": 1,
+      "average_sentence_sentiment": -0.7,
+      "positive_sentences": 0,
+      "negative_sentences": 1,
+      "neutral_sentences": 0
+    },
+    "timestamp": "2025-11-08T18:52:39.557716",
+    "text_preview": "man utd plays bad"
+  },
+  {
+    "sentiment": "negative",
+    "polarity": -0.75,
+    "subjectivity": 0.783,
+    "confidence": 75.0,
+    "emotions": [
+      "sadness"
+    ],
+    "word_count": 7,
+    "analysis_details": {
+      "sentence_count": 1,
+      "average_sentence_sentiment": -0.75,
+      "positive_sentences": 0,
+      "negative_sentences": 1,
+      "neutral_sentences": 0
+    },
+    "timestamp": "2025-11-08T18:52:51.687654",
+    "text_preview": "man utd plays bad people hate them"
+  },
+  {
+    "sentiment": "negative",
+    "polarity": -0.8,
+    "subjectivity": 0.9,
+    "confidence": 80.0,
+    "emotions": [
+      "sadness"
+    ],
+    "word_count": 1,
+    "analysis_details": {
+      "sentence_count": 1,
+      "average_sentence_sentiment": -0.8,
+      "positive_sentences": 0,
+      "negative_sentences": 1,
+      "neutral_sentences": 0
+    },
+    "timestamp": "2025-11-08T18:52:57.889483",
+    "text_preview": "hate"
+  },
+  {
+    "sentiment": "positive",
+    "polarity": 0.8,
+    "subjectivity": 0.2,
+    "confidence": 80.0,
+    "emotions": [
+      "joy"
+    ],
+    "word_count": 1,
+    "analysis_details": {
+      "sentence_count": 1,
+      "average_sentence_sentiment": 0.8,
+      "positive_sentences": 1,
+      "negative_sentences": 0,
+      "neutral_sentences": 0
+    },
+    "timestamp": "2025-11-08T19:19:00.959255",
+    "text_preview": "joy"
+  },
+  {
+    "sentiment": "positive",
+    "polarity": 0.7,
+    "subjectivity": 0.2,
+    "confidence": 70.0,
+    "emotions": [
+      "neutral"
+    ],
+    "word_count": 4,
+    "analysis_details": {
+      "sentence_count": 1,
+      "average_sentence_sentiment": 0.7,
+      "positive_sentences": 1,
+      "negative_sentences": 0,
+      "neutral_sentences": 0
+    },
+    "timestamp": "2025-11-08T20:43:30.478736",
+    "text_preview": "he laughed at me"
+  },
+  {
+    "sentiment": "neutral",
+    "polarity": 0.0,
+    "subjectivity": 0.0,
+    "confidence": 0.0,
+    "emotions": [
+      "neutral"
+    ],
+    "word_count": 6,
+    "analysis_details": {
+      "sentence_count": 1,
+      "average_sentence_sentiment": 0.0,
+      "positive_sentences": 0,
+      "negative_sentences": 0,
+      "neutral_sentences": 1
+    },
+    "timestamp": "2025-11-08T23:14:16.065230",
+    "text_preview": "she kissed me i felt ashamed"
+  }
+]
